@@ -6,3 +6,5 @@
 **Essentials**
 * [[Home]]
 * [[Getting Started]]
+    * [Installation](Getting-Started#installation)
+    * [Set-up](Getting-Started#set-up)
