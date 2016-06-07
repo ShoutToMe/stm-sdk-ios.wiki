@@ -52,4 +52,5 @@ The SDK provides a Messages class that can be used to retrieve Messages for the 
     }
     ```
 
+####Get Unread Message Count
 
