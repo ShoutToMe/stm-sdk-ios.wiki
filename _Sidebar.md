@@ -11,3 +11,5 @@
 * [[Recording Overlay]]
 * [[Current User]]
 * [[Messages]]
+    * [Get Messages](Messages#requesting-messages)
+    * [Get Unread Count](Messages#get-unread-message-count)
