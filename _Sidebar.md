@@ -5,3 +5,4 @@
 
 **Essentials**
 * [[Home]]
+* [[Getting Started]]
