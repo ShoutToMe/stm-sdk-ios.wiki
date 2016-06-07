@@ -1,4 +1,8 @@
-**STM-SDK-IOS** is the iOS library that makes it easy integrate ShoutToMe functionality into your iOS app.
+# Shout to Me iOS SDK
+[![CocoaPods](https://img.shields.io/cocoapods/p/STM.svg)](https://cocoapods.org/pods/STM)
+[![CocoaPods](https://img.shields.io/cocoapods/v/STM.svg)](https://cocoapods.org/pods/STM)
+
+This is the iOS library that makes it easy integrate ShoutToMe functionality into your iOS app.
 
 #Feature Overview
 
