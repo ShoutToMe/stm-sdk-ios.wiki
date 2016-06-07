@@ -1,6 +1,11 @@
+<p align="center">
+[[https://github.com/ShoutToMe/stm-sdk-ios/blob/master/screen-shots/stm-recording-overlay-view-controller.png | height = 300px]]
+[[https://github.com/ShoutToMe/stm-sdk-ios/blob/master/screen-shots/stm-recording-overlay-view-controller-sending.png | height = 300px]]
+</p>
+
 The SDK provides a `STMRecordingOverlay` view controller to simplify recording shouts and sending them to the API. Follow the steps below to set-up and use the overlay.
 
-![Name Project](/screen-shots/stm-recording-overlay-view-controller.png)
+___
 
 1. Import "STMRecordingOverlayViewController.h" to the header of your view controller:
 
