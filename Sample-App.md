@@ -1,1 +1,1 @@
-The iOS sample app included with this project demonstrates how to correctly setup and use the SDK. The example app can be found under the Example Directory. Some features of the library are not used in the sample app. They are all documented in this wiki.
+The iOS sample app included with this project demonstrates how to correctly setup and use the SDK. The example app can be found under the [Example directory](https://github.com/ShoutToMe/stm-sdk-ios/tree/master/Example). Some features of the library are not used in the sample app. They are all documented in this wiki.
