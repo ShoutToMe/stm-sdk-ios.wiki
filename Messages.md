@@ -43,7 +43,7 @@ The SDK provides a Messages class that can be used to retrieve Messages for the 
     #pragma mark - Messages Delegates
     - (void)MessagesResults:(NSArray *)arrayMessages
     {
-        // Do whatever with arrayMessages, load them into a table view data source...ect
+        // Do something with arrayMessages, load them into a table view data source...ect
 
         // Update the user's LastReadMessages date
         // If this is not updated, the call to requestForUnreadMessageCountWithDelegate will return 
@@ -54,3 +54,36 @@ The SDK provides a Messages class that can be used to retrieve Messages for the 
 
 ####Get Unread Message Count
 
+1. Import "STM.h" to the header of your view controller:
+
+    ```objc
+    //ViewController.h
+
+    #import <STM.h>
+    ```
+2. Implement the MessagesDelegate:
+    ```objc
+    //ViewController.h
+
+    @interface ViewController : UIViewController<MessagesDelegate>
+
+    @end
+    ```
+3. Request unread message count in your ViewController:
+    ```objc
+    //ViewController.m
+
+    - (void)viewDidLoad {
+        [super viewDidLoad];
+        [[STM messages] requestForUnreadMessageCountWithDelegate:self];
+    }
+    ```
+4. Implement MessagesDelegate UnreadMessageResults delegate:
+    ```objc
+    //ViewController.m
+
+    #pragma mark - Messages Delegates
+    - (void)UnreadMessageResults:(NSNumber *)count {
+        // Do something with count, like setting a label's text, ect...
+    }
+    ```
