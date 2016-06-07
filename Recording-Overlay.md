@@ -44,20 +44,19 @@ ___
     * @param shout - the shout created
     * @param err - an error object
     */
-  -(void)shoutCreated:(STMShout*)shout error:(NSError*)err {
-      if (err) {
-          NSLog(@"[shoutCreated] error: %@", [err localizedDescription]);
-      } else {
-          NSLog(@"Shout Created with Id: %@", shout.str_id);
-      }
-  }
-
+    -(void)shoutCreated:(STMShout*)shout error:(NSError*)err {
+        if (err) {
+            NSLog(@"[shoutCreated] error: %@", [err localizedDescription]);
+        } else {
+            NSLog(@"Shout Created with Id: %@", shout.str_id);
+        }
+    }
     /**
-     * overlayClosed
-     * Called when the STMRecordingOverlay has been closed
-     * @param bDismissed - true if the user clicked the top right close button or 
-     *                     the audio was too short.
-     */
+    * overlayClosed
+    * Called when the STMRecordingOverlay has been closed
+    * @param bDismissed - true if the user clicked the top right close button or 
+    *                     the audio was too short.
+    */
     - (void)overlayClosed:(BOOL)bDismissed {
         NSLog(@"bDismissed: %d", bDismissed);
         self.overlayController = nil;
