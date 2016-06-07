@@ -7,6 +7,10 @@ The easiest way to install STM is to use CocoaPods. To do so, simply add the fol
 
 pod 'STM'
 
+##Manual Installation
+
+The other way to install STM, is to drag and drop the Pod folder into your Xcode project. When you do so, check the "Copy items into destination group's folder" box.
+
 #Set-up
 
 Follow the steps below to get everything up and running.
