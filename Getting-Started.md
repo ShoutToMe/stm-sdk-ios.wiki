@@ -37,17 +37,12 @@ Follow the steps below to get everything up and running.
 
 
   - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-      
-  // This category is appropriate for simultaneous recording and playback, and also for apps that record and play back but not simultaneously.
-      [[AVAudioSession sharedInstance] setCategory:AVAudioSessionCategoryPlayAndRecord error:nil];
-      // Activates your app’s audio session.
-      [[AVAudioSession sharedInstance] setActive:YES error:nil];
-      
+  
       // Initialize Shout To Me SDK, Replace with your Shout to Me token
-      [STM initWithAccessToken:@"STM_ACCESS_TOKEN"];
+      [STM initWithAccessToken:@"YOUR_STM_ACCESS_TOKEN=" andApplication:application];
       
       // Set your channel Id
-      [STM setChannelId:@"CHANNEL_ID"];
+      [STM setChannelId:@"YOUR_CHANNEL_ID"];
       
       return YES;
   }
