@@ -27,7 +27,7 @@ ___
     ```objc
     - (IBAction)recordTouched:(id)sender {
         NSError *error;
-    [STM presentRecordingOverlayWithViewController:self andTags:nil andTopic:nil andMaxListeningSeconds:nil andDelegate:self andError:&error];
+        [STM presentRecordingOverlayWithViewController:self andTags:nil andTopic:nil andMaxListeningSeconds:nil andDelegate:self andError:&error];
     }
     ```
 
