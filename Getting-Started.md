@@ -20,7 +20,7 @@ Follow the steps below to get everything up and running.
 
     [NSLocationUsageDescription](https://developer.apple.com/library/ios/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW27)
 
-    [NSLocationWhenInUseUsageDescription](https://developer.apple.com/library/ios/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW26)
+    [NSLocationAlwaysUsageDescription](https://developer.apple.com/library/content/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW18)
 
     Both are strings and should be set to: "Your location is used to find shouts near you."
 
@@ -37,14 +37,13 @@ Follow the steps below to get everything up and running.
 
 
   - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-      
-  // This category is appropriate for simultaneous recording and playback, and also for apps that record and play back but not simultaneously.
-      [[AVAudioSession sharedInstance] setCategory:AVAudioSessionCategoryPlayAndRecord error:nil];
-      // Activates your app’s audio session.
-      [[AVAudioSession sharedInstance] setActive:YES error:nil];
-      
+            
       // Initialize Shout To Me SDK, Replace with your Shout to Me token
-      [STM initWithAccessToken:@"STM_ACCESS_TOKEN"];
+      [STM initWithAccessToken:@"STM_ACCESS_TOKEN" andApplication:application andDelegate:self];
+      // Optional, this will setup notifications from ShoutToMe (additional steps are required)
+      [STM setupNotificationsWithApplication:application];
+      // Initialize the STM Location manager, this will ask for the required permissions. Or you can ask for the required location permissions and call this after.
+      [STMLocation initAll];
       
       // Set your channel Id
       [STM setChannelId:@"CHANNEL_ID"];
