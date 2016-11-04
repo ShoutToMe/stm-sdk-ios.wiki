@@ -14,12 +14,11 @@ ___
 
     #import <STMRecordingOverlayViewController.h>
     ```
-2. Implement the STMRecordingOverlayDelegate and add a overlayController property to the same view controller:
+2. Implement the STMRecordingOverlayDelegate:
     ```objc
     //ViewController.h
 
     @interface ViewController : UIViewController<STMRecordingOverlayDelegate>
-    @property (nonatomic, strong) STMRecordingOverlayViewController *overlayController;
 
     @end
     ```
@@ -27,9 +26,8 @@ ___
 3. Call the Recording overlay, in this case when a button is touched:
     ```objc
     - (IBAction)recordTouched:(id)sender {
-        self.overlayController = [[STMRecordingOverlayViewController alloc] init];
-        self.overlayController.delegate = self;
-        [self presentViewController:self.overlayController animated:YES completion:nil];
+        NSError *error;
+    [STM presentRecordingOverlayWithViewController:self andTags:nil andTopic:nil andMaxListeningSeconds:nil andDelegate:self andError:&error];
     }
     ```
 
