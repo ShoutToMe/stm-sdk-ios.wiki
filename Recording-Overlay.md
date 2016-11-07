@@ -57,5 +57,4 @@ ___
     */
     - (void)overlayClosed:(BOOL)bDismissed {
         NSLog(@"bDismissed: %d", bDismissed);
-        self.overlayController = nil;
     }
