@@ -3,7 +3,7 @@
 
 ##Set-up
 
-####1. Call `setupNotificationsWithApplication:application` to setup notifications inside of `didFinishLaunchingWithOptions` of the AppDelegate.
+1. Call `setupNotificationsWithApplication:application` to setup notifications inside of `didFinishLaunchingWithOptions` of the AppDelegate.
  
 ```objc
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
@@ -11,7 +11,7 @@
 }
 ```
 
-####2. Call related Shout to Me notification methods within the Remote Notification callbacks.
+2. Call related Shout to Me notification methods within the Remote Notification callbacks.
 
 ```objc
 
