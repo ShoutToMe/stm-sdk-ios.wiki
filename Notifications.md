@@ -23,15 +23,14 @@
 
 3.Call related Shout to Me notification methods within the Remote Notification callbacks inside of the AppDelegate.
 
-```objc
+    ```objc
+    - (void)application:(UIApplication*)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData*)deviceToken{
+        [STM didRegisterForRemoteNotificationsWithDeviceToken: deviceToken];
+    }
 
-- (void)application:(UIApplication*)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData*)deviceToken{
-    [STM didRegisterForRemoteNotificationsWithDeviceToken: deviceToken];
-}
-
-- (void)application:(UIApplication *)application didReceiveRemoteNotification:(NSDictionary *)userInfo fetchCompletionHandler:(void (^)(UIBackgroundFetchResult))completionHandler {
-    [STM didReceiveRemoteNotification:userInfo ForApplication:application fetchCompletionHandler:completionHandler];
-}
-```
+    - (void)application:(UIApplication *)application didReceiveRemoteNotification:(NSDictionary *)userInfo fetchCompletionHandler:(void (^)(UIBackgroundFetchResult))completionHandler {
+        [STM didReceiveRemoteNotification:userInfo ForApplication:application fetchCompletionHandler:completionHandler];
+    }
+    ```
 
 4.When a STM notification comes in
