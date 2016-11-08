@@ -16,13 +16,17 @@ The other way to install STM, is to drag and drop the Pod folder into your Xcode
 Follow the steps below to get everything up and running.
 
 1. Edit Info.plist
-    a. The STM SDK prefers two keys be added to your app's Info.plist. These aren't required but user location will not be a part of the shout if not added.
+    * The STM SDK prefers two keys be added to your app's Info.plist. These aren't required but user location will not be a part of the shout if not added.
 
     [NSLocationUsageDescription](https://developer.apple.com/library/ios/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW27)
 
     [NSLocationAlwaysUsageDescription](https://developer.apple.com/library/content/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW18)
 
     Both are strings and should be set to: "Your location is used to find shouts near you."
+
+    * THE STM SDK requires mic permissions if you are going to use the Recording overlay as well.
+
+    [NSMicrophoneUsageDescription](https://developer.apple.com/library/content/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW25)
 
 2. Import "STM.h" to the header of AppDelegate.h:
   ```objc
