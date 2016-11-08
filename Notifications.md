@@ -3,7 +3,16 @@
 
 ##Set-up
 
-1. Call `setupNotificationsWithApplication:application` to setup notifications inside of `didFinishLaunchingWithOptions` of the AppDelegate.
+1. Implement the `STMDelegate`
+```objc
+#import <STM.h>
+
+@interface AppDelegate : UIResponder <UIApplicationDelegate, STMDelegate>
+@property (strong, nonatomic) UIWindow *window;
+@end
+
+```
+2. Call `setupNotificationsWithApplication:application` to setup notifications inside of `didFinishLaunchingWithOptions` of the AppDelegate.
  
 ```objc
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
@@ -11,7 +20,7 @@
 }
 ```
 
-2. Call related Shout to Me notification methods within the Remote Notification callbacks.
+3. Call related Shout to Me notification methods within the Remote Notification callbacks inside of the AppDelegate.
 
 ```objc
 
@@ -23,3 +32,5 @@
     [STM didReceiveRemoteNotification:userInfo ForApplication:application fetchCompletionHandler:completionHandler];
 }
 ```
+
+3. When a STM notification comes in
