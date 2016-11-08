@@ -16,7 +16,7 @@ The other way to install STM, is to drag and drop the Pod folder into your Xcode
 Follow the steps below to get everything up and running.
 
 1. Edit Info.plist
-    The STM SDK prefers two keys be added to your app's Info.plist. These aren't required but user location will not be a part of the shout if not added.
+    a. The STM SDK prefers two keys be added to your app's Info.plist. These aren't required but user location will not be a part of the shout if not added.
 
     [NSLocationUsageDescription](https://developer.apple.com/library/ios/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW27)
 
