@@ -21,7 +21,7 @@
     }
     ```
 
-3.Call related Shout to Me notification methods within the Remote Notification callbacks inside of the AppDelegate.
+3. Call related Shout to Me notification methods within the Remote Notification callbacks inside of the AppDelegate.
 
     ```objc
     - (void)application:(UIApplication*)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData*)deviceToken{
