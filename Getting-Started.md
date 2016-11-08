@@ -22,7 +22,7 @@ Follow the steps below to get everything up and running.
 
         [NSLocationAlwaysUsageDescription] (https://developer.apple.com/library/content/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW18)
 
-            Both are strings and should be set to: "Your location is used to find shouts near you."
+        Both are strings and should be set to: "Your location is used to find shouts near you."
 
     * THE STM SDK requires mic permissions if you are going to use the Recording overlay as well
         [NSMicrophoneUsageDescription] (https://developer.apple.com/library/content/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW25)
