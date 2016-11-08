@@ -3,7 +3,7 @@
 
 ##Set-up
 
-1.Implement the `STMDelegate` inside `AppDelegate.h`
+1. Implement the `STMDelegate` inside `AppDelegate.h`
 ```objc
 #import <STM.h>
 
@@ -12,7 +12,7 @@
 @end
 
 ```
-2.Call `setupNotificationsWithApplication:application` to setup notifications inside of `didFinishLaunchingWithOptions` of the AppDelegate.
+2. Call `setupNotificationsWithApplication:application` to setup notifications inside of `didFinishLaunchingWithOptions` of the AppDelegate.
  
 ```objc
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
