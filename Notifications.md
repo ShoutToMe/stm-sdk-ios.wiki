@@ -33,4 +33,19 @@
     }
     ```
 
-4.When a STM notification comes in
+4. Implement the `STMNotificationRecieved` to listen for Shout to Me notifications.
+
+    
+
+    ```objc
+    -(void)STMNotificationRecieved:(NSDictionary *)notification {
+        // In this case we are posting a location notification so we can handle it in our app.
+    
+        UILocalNotification *localNotification = [[UILocalNotification alloc] init];
+        localNotification.alertTitle = [Utils stringFromKey:@"title" inDictionary:notification];
+        localNotification.alertBody = [Utils stringFromKey:@"body" inDictionary:notification];
+        localNotification.userInfo = notification;
+    
+        [[UIApplication sharedApplication] scheduleLocalNotification:localNotification];
+    }
+    ```
