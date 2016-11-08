@@ -33,4 +33,4 @@
 }
 ```
 
-3. When a STM notification comes in
+4. When a STM notification comes in
