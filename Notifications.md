@@ -3,7 +3,7 @@
 
 ##Set-up
 
-1. Implement the `STMDelegate`
+1. Implement the `STMDelegate` inside `AppDelegate.h`
 ```objc
 #import <STM.h>
 
