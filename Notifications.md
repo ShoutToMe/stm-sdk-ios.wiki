@@ -5,14 +5,14 @@
 
 1. Implement the `STMDelegate` inside `AppDelegate.h`
 
-```objc
-#import <STM.h>
+    ```objc
+    #import <STM.h>
 
-@interface AppDelegate : UIResponder <UIApplicationDelegate, STMDelegate>
-@property (strong, nonatomic) UIWindow *window;
-@end
+    @interface AppDelegate : UIResponder <UIApplicationDelegate, STMDelegate>
+    @property (strong, nonatomic) UIWindow *window;
+    @end
+    ```
 
-```
 2. Call `setupNotificationsWithApplication:application` to setup notifications inside of `didFinishLaunchingWithOptions` of the AppDelegate.
  
     ```objc
