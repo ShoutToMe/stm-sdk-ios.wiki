@@ -4,7 +4,7 @@ The Shout to Me SDK uses location to tag shouts with lat/lon. It also uses the l
 ##Set-up
 
 1. Edit Info.plist
-    * The STM SDK prefers two keys be added to your app's Info.plist. These aren't required but user location will not be a part of the shout if not added.
+    * Add these keys to the Info.plist:
 
         [NSLocationUsageDescription] (https://developer.apple.com/library/ios/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW27)
 
