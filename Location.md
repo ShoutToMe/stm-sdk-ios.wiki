@@ -18,4 +18,6 @@ The Shout to Me SDK uses location to tag shouts with lat/lon. It also uses the l
     [[[STM location] locationManager] requestAlwaysAuthorization];
     ```
     This will ask the user to use their location like so:
+[[https://github.com/ShoutToMe/stm-sdk-ios/blob/master/screen-shots/notification-example.jpg | height = 300px]]
+
 
