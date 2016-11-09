@@ -11,3 +11,11 @@ The Shout to Me SDK uses location to tag shouts with lat/lon. It also uses the l
         [NSLocationAlwaysUsageDescription] (https://developer.apple.com/library/content/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW18)
 
         Both are strings and should be set to something like: "Your location is used to find shouts near you."
+
+2. You then need to request permission from the user to use their location. You can use your own location manager to do this or you can use the Shout to Me SDK Location Manager. Here's how to use the STM SDK Location Manager:
+
+    ```objc
+    [[[STM location] locationManager] requestAlwaysAuthorization];
+    ```
+    This will ask the user to use their location like so:
+
