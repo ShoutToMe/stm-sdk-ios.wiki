@@ -13,6 +13,7 @@ The Shout to Me SDK uses location to tag shouts with lat/lon. It also uses the l
         Both are strings and should be set to something like: "Your location is used to find shouts near you."
 
 2. You then need to request permission from the user to use their location. You can use your own location manager to do this or you can use the Shout to Me SDK Location Manager. 
+    
     Here's how to use the STM SDK Location Manager:
 
     ```objc
