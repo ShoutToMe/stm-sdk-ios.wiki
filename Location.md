@@ -24,8 +24,12 @@ The Shout to Me SDK uses location to tag shouts with lat/lon. It also uses the l
 
     If you already have a location manager and want to use that. Inside of the `didChangeAuthorizationStatus` callback, call this Shout to Me method:
     ```objc
-    NSError *error;
-    [[STM location] startWithError:&error];
+    - (void)locationManager:(CLLocationManager *)manager didChangeAuthorizationStatus:(CLAuthorizationStatus)status {
+        if (status == kCLAuthorizationStatusAuthorizedAlways) {
+            NSError *error;
+           [[STM location] startWithError:&error];
+        }
+    }
     ```
 
 
